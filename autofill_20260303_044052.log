@@ -1,0 +1,43 @@
+2026-03-03 04:41:01 - GoogleFormFiller - INFO - Chrome WebDriver initialized successfully
+2026-03-03 04:41:01 - GoogleFormFiller - INFO - Loading form from URL: https://docs.google.com/forms/d/e/1FAIpQLSdNV2pI7jglx3rWn0Prq4VQuFU-nZxim9zc_y9RpX35QGEpZg/viewform
+2026-03-03 04:41:10 - GoogleFormFiller - INFO - Form loaded successfully
+2026-03-03 04:41:10 - GoogleFormFiller - INFO - Starting to fill form with 7 fields
+2026-03-03 04:41:10 - GoogleFormFiller - WARNING - Could not locate text input for: full_name
+2026-03-03 04:41:11 - GoogleFormFiller - WARNING - Could not locate text input for: email
+2026-03-03 04:41:11 - GoogleFormFiller - WARNING - Could not locate text input for: address
+2026-03-03 04:41:11 - GoogleFormFiller - WARNING - Could not locate text input for: phone_number
+2026-03-03 04:41:11 - GoogleFormFiller - WARNING - Could not locate text input for: college
+2026-03-03 04:41:11 - GoogleFormFiller - WARNING - Could not locate text input for: department
+2026-03-03 04:41:21 - GoogleFormFiller - INFO - Form filling completed: 0 successful, 7 failed
+2026-03-03 04:41:21 - GoogleFormFiller - WARNING - Failed fields: full_name, email, address, phone_number, college, department, option_1
+2026-03-03 04:41:21 - GoogleFormFiller - WARNING - Some fields failed to fill, continuing to submission...
+2026-03-03 04:41:21 - GoogleFormFiller - INFO - Attempting to submit form
+2026-03-03 04:41:23 - GoogleFormFiller - ERROR - Error submitting form: Message: element click intercepted: Element <span class="NPEfkd RveJvd snByac">...</span> is not clickable at point (490, 717). Other element would receive the click: <div class="mjANdc eEPege">...</div>
+  (Session info: chrome=145.0.7632.117); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff76542aa55
+	0x7ff765188630
+	0x7ff764f1d75d
+	0x7ff764f80b65
+	0x7ff764f7e27a
+	0x7ff764f7b115
+	0x7ff764f79fc7
+	0x7ff764f6b426
+	0x7ff764fa19da
+	0x7ff764f6aca6
+	0x7ff764fc591c
+	0x7ff764f69098
+	0x7ff764f69f83
+	0x7ff765457810
+	0x7ff765451afd
+	0x7ff765472c1a
+	0x7ff7651a3345
+	0x7ff7651ab81c
+	0x7ff765191924
+	0x7ff765191ad6
+	0x7ff765177e47
+	0x7ffafed8e8d7
+	0x7ffaffe2c40c
+
+2026-03-03 04:41:25 - GoogleFormFiller - INFO - WebDriver closed
